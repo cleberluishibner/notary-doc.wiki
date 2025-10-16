@@ -43,6 +43,4 @@ Cada conta a receber pode conter uma ou mais parcelas.
 ---
 
 ## Observações
-
-- Os campos **receivedAmount** e **amountDue** são calculados automaticamente pelo sistema.
 - O status das parcelas e da conta refletem o andamento dos recebimentos.
