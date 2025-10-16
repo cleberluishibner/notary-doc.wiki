@@ -1,5 +1,3 @@
-# Contas a Receber
-
 ## Campos Principais
 
 | Campo             | Descrição                                                                                                   |
