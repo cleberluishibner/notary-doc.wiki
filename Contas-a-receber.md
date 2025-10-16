@@ -1,6 +1,6 @@
 ## Campos Principais
 
-| Campo             | Descrição                                                                                                   |
+| Campo             | Descrição                                                                                                  |
 |-------------------|------------------------------------------------------------------------------------------------------------|
 | **id**            | Identificador único da conta a receber.                                                                    |
 | **customerId**    | Identificador do cliente.                                                                                  |
@@ -28,15 +28,17 @@
 
 Cada conta a receber pode conter uma ou mais parcelas.
 
-| Campo               | Descrição                                                        |
-|---------------------|------------------------------------------------------------------|
-| **id**              | Identificador único da parcela.                                  |
-| **receivableId**    | Identificador da conta a receber associada.                      |
-| **dueDate**         | Data de vencimento da parcela.                                   |
-| **installmentAmount** | Valor total a receber nesta parcela.                           |
-| **receivedAmount**  | Valor já recebido nesta parcela.                                 |
-| **discountAmount**  | Valor de desconto aplicado na parcela.                           |
-| **status**          | Status da parcela:<br> - **PENDING**<br> - **PAID**<br> - **OVERDUE** |
+| Campo                  | Descrição                                                        |
+|------------------------|------------------------------------------------------------------|
+| **id**                 | Identificador único da parcela.                                  |
+| **receivableId**       | Identificador da conta a receber associada.                      |
+| **dueDate**            | Data de vencimento da parcela.                                   |
+| **installmentAmount**  | Valor total a receber nesta parcela.                           |
+| **receivedAmount**     | Valor já recebido nesta parcela.                                 |
+| **discountAmount**     | Valor de desconto aplicado na parcela.                           |
+| **amountLateInterest** | Valor dos juros em atraso.                                        |
+| **amountLateFee**      | Valor da multa por atraso.                                       |
+| **status**             | Status da parcela:<br> - **PENDING**<br> - **PAID**<br> - **OVERDUE** |
 
 ---
 
