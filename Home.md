@@ -7,4 +7,6 @@ Bem-vindo à documentação! Aqui você encontra tudo o que precisa saber sobre 
 ## 📑 Sumário
 
 - [Contas a receber](./Contas-a-receber)
+- [APIs](./APIs)
+
 
